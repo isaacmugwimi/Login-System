@@ -1,0 +1,102 @@
+.create-user-page {
+  padding: 0 35px;
+}
+.create-user-page p {
+  font-size: 17px;
+}
+.create-user-head {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 35px;
+  text-decoration: underline;
+}
+.names-section {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.names-section .names {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.names-section .nameInputs {
+  display: flex;
+  margin-top: 5px;
+  justify-content: space-between;
+}
+
+.names-section .nameInputs input {
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #8aae29;
+  border-top: 1px solid #8aae29;
+  padding: 5px 0px 5px 10px;
+  font-size: 14px;
+  letter-spacing: 1.3px;
+  border-radius: 10px;
+  background-color: #15191c;
+  color: white;
+}
+
+.create-user-center-section {
+  padding: 20px 18%;
+}
+.create-user-center-section p{
+    margin-bottom: 5px;
+}
+.create-user-center-section input {
+    margin-bottom: 15px;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #8aae29;
+  border-top: 1px solid #8aae29;
+  padding: 5px 0px 5px 10px;
+  font-size: 14px;
+  letter-spacing: 1.3px;
+  border-radius: 10px;
+  background-color: #15191c;
+  color: white;
+  width: 250px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+}
+.buttons button{
+    width: 45%;
+    padding: 8px 0;
+    border-radius: 20px;
+    border: none;
+    background-color: #8aae29;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.buttons button:hover{
+    background-color: #72911f;
+}
+
+.back-to-login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    gap: 5px;
+    margin-top: 20px;
+    padding: 5px 10px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    color: #8aae29;
+    cursor: pointer;
+}
+
+.back-to-login:hover{
+    /* text-decoration: underline; */
+    border: 1px solid #8aae29;
+    border-radius: 20px;
+}

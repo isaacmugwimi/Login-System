@@ -1,0 +1,226 @@
+/* Login.css */
+
+/* body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("/assets/bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation: animateBg 2s linear infinite;
+  z-index: -1; 
+} */
+
+
+
+#main-page {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  color: white;
+  margin: 80px auto;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  border: 1px solid white;
+}
+.landing-page {
+  width: 50%;
+  background-color: #15191c;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  border-radius: 10px 0 0 10px;
+  /* backdrop-filter: blur(1px); */
+}
+
+.landing-page img {
+  width: 110px;
+  height: 130px;
+}
+
+.landing-page h1 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-size: 50px;
+  color: #8aae29;
+}
+.landing-page h1 span {
+  font-size: 35px;
+  font-weight: 600;
+  /* margin-bottom: 20px; */
+}
+.login-page {
+  width: 50%;
+  background-color: #1d2328;
+  height: 600px;
+  border-radius: 0 10px 10px 0;
+  color: #a9e031;
+  padding-left: 20px;
+}
+.social-icons {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+.social-icons .icon {
+  width: 32px;
+  height: 32px;
+  background-size: cover;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.twitter {
+  background: url("/assets/icons8_Twitter_32px.png");
+}
+
+.twitter:hover {
+  background: url("/assets/icons8_Twitter_32px_2.png");
+}
+
+.facebook {
+  background: url("/assets/icons8_Facebook_32px_2.png");
+}
+.facebook:hover {
+  background: url("/assets/icons8_Facebook_32px_8.png");
+}
+
+.instagram {
+  background: url("/assets/icons8_Instagram_32px.png");
+}
+.instagram:hover {
+  background: url("/assets/icons8_Instagram_32px_3.png");
+}
+
+.youtube {
+  background: url("/assets/icons8_YouTube_32px.png");
+}
+.youtube:hover {
+  background: url("/assets/icons8_YouTube_32px_1.png");
+}
+
+
+.gmail {
+  background: url("/assets/icons8_Gmail_32px_3.png");
+  width: 20px;   /* make Gmail smaller */
+  height: 20px;  /* keep proportions */
+
+}
+
+.gmail:hover {
+  background: url("/assets/icons8_Gmail_32px_2.png");
+  
+}
+.connect-with-us {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.loging-page-details {
+  /* background-color: red; */
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+.loging-page-details .login-page-image {
+  width: 120px;
+  /* height: 120px; */
+  margin-bottom: 10px;
+}
+
+.loging-page-details .id-no-label {
+  font-size: 17px;
+}
+
+.loging-page-details .password-label {
+  margin-top: 20px;
+  font-size: 17px;
+}
+.id-number-input,
+.password-number-input {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.id-number-input input,
+.password-number-input input {
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #8aae29;
+  border-top: 1px solid #8aae29;
+  padding: 5px 10px;
+  /* padding-left: 10px; */
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  width: 280px;
+  border-radius: 10px;
+  background-color: #15191c;
+  color: white;
+}
+.password-number-input input{
+  position: relative;
+}
+.password-number-input .password-image{
+  position:absolute;
+  left:90%;
+  top:53%;
+  width: 18px;
+}
+.forgot-password-section {
+  width: 80%;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  margin-right: 10px;
+}
+.forgot-password {
+  color: #8aae29;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.login-button {
+  width: 67%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 17px;
+  padding: 10px 0;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  background-color: #8aae29;
+  color: black;
+  font-weight: 500;
+  margin-left: 50px;
+  /* display: flex;
+    justify-content: center; */
+}
+.login-button:hover {
+  background-color: #fbd71d;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.or-part {
+  margin-left: 50px;
+}
+
+.create-user {
+  color: #8aae29;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 20px;
+  align-self: center;
+}

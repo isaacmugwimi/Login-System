@@ -1,0 +1,2 @@
+rmdir -r -force .git
+// to remove git history
